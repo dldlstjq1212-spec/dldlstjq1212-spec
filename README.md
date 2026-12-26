@@ -13,9 +13,10 @@ He is always asleep in real life and the strongest one in his dreams. Fight 50 b
 
 | Game | What you do |
 |---|---|
-| [Sleep Till 7](https://dldlstjq1212-spec.itch.io/sleep-till-7) | Survive from midnight to 7 a.m. A new nightmare boss every hour, about two minutes |
+| [Sleep Till 7](https://dldlstjq1212-spec.itch.io/sleep-till-7) | Stay asleep from 11 p.m. to 7 a.m. A new nightmare boss every hour, about two minutes |
 | [Name That Nightmare](https://dldlstjq1212-spec.itch.io/name-that-nightmare) | Daily guessing game. A monster is built one shape at a time |
 | [Baku Eats Nightmares](https://dldlstjq1212-spec.itch.io/baku) | Eat nightmares, spit out stars, save the first dream of the year |
+| [First Dream of 2027](https://dldlstjq1212-spec.github.io/luciddreamhero/first-dream/) ([日本語](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/first-dream/) · [한국어](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/first-dream/)) | Draw the first dream of the new year, plus a treasure ship to print and put under your pillow |
 | [Are You Dreaming?](https://dldlstjq1212-spec.itch.io/are-you-dreaming) | Count the fingers. The reality check lucid dreamers use, as a game |
 
 ### 🖨️ Free printables
