@@ -21,6 +21,8 @@ He is always asleep in real life and the strongest one in his dreams. Fight 50 b
 
 ### 🖨️ Free printables
 
+[2027 bingo card maker](https://dldlstjq1212-spec.github.io/luciddreamhero/2027-bingo-card/): New Year goals or funny predictions, 8 languages, blank PDF templates ([한국어](https://dldlstjq1212-spec.github.io/luciddreamhero/ko/2027-bingo-card/) · [日本語](https://dldlstjq1212-spec.github.io/luciddreamhero/ja/2027-bingo-card/))
+
 [2027 monster calendar, 12 coloring pages and 8 bead patterns](https://github.com/dldlstjq1212-spec/free-monster-printables) (PDF, no sign-up)
 
 ### 🐾 More Android games
